@@ -1,8 +1,4 @@
 <!-- ============ TOP BADGES ============ -->
-<p align="left">
-  <!-- WakaTime: replace YOUR-WAKATIME-ID with the UUID from wakatime.com/settings/account (Badge section). Delete this line if you don't use WakaTime. -->
-  <a href="https://wakatime.com/@YOUR-WAKATIME-ID"><img src="https://wakatime.com/badge/user/YOUR-WAKATIME-ID.svg" alt="wakatime" /></a>
-</p>
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=Dadzie15&label=Visitors&color=0e75b6&style=flat" alt="visitors" />
 </p>
@@ -21,10 +17,9 @@
 
 <!-- ============ SOCIALS ============ -->
 <p align="center">
-  <a href="https://sams-coffee-house.netlify.app"><img src="https://img.shields.io/badge/Website-FF5722?style=for-the-badge&logo=netlify&logoColor=white" alt="Website" /></a>
+  <a href="https://flowlycof.vercel.app"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
   <!-- Replace samuel-dadzie-51b67a35a with your LinkedIn handle -->
   <a href="https://www.linkedin.com/in/samuel-dadzie-51b67a35a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://mastodon.social/@Sammy"><img src="https://img.shields.io/badge/Mastodon-6364FF?style=for-the-badge&logo=mastodon&logoColor=white" alt="Mastodon" /></a>
   <a href="mailto:dadzies154@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -35,7 +30,7 @@
 - ✨ I design and build products people enjoy using, from Figma to production.
 - 🎓 IT student at the **University of Ghana**, based in Accra.
 - 🔭 Currently building **[Jeovely](https://github.com/Dadzie15/jeovely)**, a full-stack SaaS workflow automation platform.
-- ☕ Check out **[Sam's Coffee House](https://sams-coffee-house.netlify.app)**, a specialty coffee shop landing page.
+- ☕ Check out **[FlowlyCof](https://flowlycof.vercel.app)**, a coffee brand homepage built with Next.js ([code](https://github.com/Dadzie15/flowlycof)).
 - 📫 Reach me: [dadzies154@gmail.com](mailto:dadzies154@gmail.com)
 - 💬 Ask me anything [here](https://github.com/Dadzie15/Dadzie15/issues)
 
@@ -69,8 +64,8 @@
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Dadzie15&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Samuel's GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dadzie15&layout=compact&theme=radical&langs_count=8" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Dadzie15&theme=radical" alt="Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Dadzie15&theme=radical" alt="Top Languages" />
 </p>
 
 ---
@@ -83,19 +78,9 @@
 
 ---
 
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Dadzie15&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1" alt="trophy" />
-</p>
-
 <!-- ============ OPTIONAL: daily.dev DevCard ============
 Get your card at app.daily.dev → Profile → DevCard, then paste its embed code here, e.g.:
 <p align="center">
   <a href="https://app.daily.dev/YOUR-DAILYDEV-USERNAME"><img src="https://api.daily.dev/devcards/v2/YOUR-DEVCARD-ID.png?type=default&r=xyz" width="400" alt="Samuel's Dev Card"/></a>
 </p>
 -->
-
-<p align="left">
-  <a href="https://committers.top/ghana_public#Dadzie15"><img src="https://user-badge.committers.top/ghana_public/Dadzie15.svg" alt="committers.top rank" /></a>
-</p>
