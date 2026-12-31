@@ -11,13 +11,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Thank+you%2C+2026+%F0%9F%91%8B;2027+is+almost+here+%E2%9C%A8;New+year%2C+new+builds+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
-<h2 align="center">⏳ 9 hours 50 min until 2027</h2>
+<h2 align="center">⏳ 3 hours 16 min until 2027</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/2027_in-9_hours_50_min-A855F7?style=for-the-badge&logo=clockify&logoColor=white" alt="countdown" />
+  <img src="https://img.shields.io/badge/2027_in-3_hours_16_min-A855F7?style=for-the-badge&logo=clockify&logoColor=white" alt="countdown" />
 </p>
-<p align="center"><code>2026 ████████████████████████ 99.9%</code></p>
-<p align="center"><sub>Last updated 31 Dec, 14:09 GMT · Accra, Ghana 🇬🇭</sub></p>
+<p align="center"><code>2026 ████████████████████████ 100.0%</code></p>
+<p align="center"><sub>Last updated 31 Dec, 20:43 GMT · Accra, Ghana 🇬🇭</sub></p>
 
 ### 🎞️ My 2026 in a nutshell
 
