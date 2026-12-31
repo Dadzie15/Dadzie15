@@ -48,6 +48,13 @@ def banner(text):
     )
 
 
+BALLOONS = (
+    '<p align="center">\n'
+    '  <img width="100%" src="assets/balloons.svg" alt="Balloons popping" />\n'
+    "</p>\n"
+)
+
+
 def typing(lines):
     joined = ";".join(quote(l).replace("%20", "+") for l in lines)
     return (
@@ -80,6 +87,7 @@ if phase == "countdown":
     festive = (
         VISITORS
         + banner("Goodbye 2026")
+        + BALLOONS
         + typing(["Thank you, 2026 👋", "2027 is almost here ✨", "New year, new builds 🚀"])
         + f'\n<h2 align="center">⏳ {countdown} until 2027</h2>\n\n'
         + '<p align="center">\n'
@@ -105,6 +113,7 @@ elif phase == "newyear":
     festive = (
         VISITORS
         + banner("Happy New Year 2027")
+        + BALLOONS
         + typing(["Happy New Year! 🎉", "Welcome, 2027 🥂", "Let's build something great 🚀"])
         + '\n<h2 align="center">🎆 Happy New Year from Accra! 🎆</h2>\n\n'
         + '<p align="center">Thank you for following my journey in 2026.<br/>'
