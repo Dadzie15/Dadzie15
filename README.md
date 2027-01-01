@@ -2,35 +2,21 @@
   <img src="https://komarev.com/ghpvc/?username=Dadzie15&label=Visitors&color=0e75b6&style=flat" alt="visitors" />
 </p>
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,100:F75C7E&height=200&section=header&text=Goodbye%202026&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Goodbye 2026" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,100:F75C7E&height=200&section=header&text=Happy%20New%20Year%202027&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Happy New Year 2027" />
 </p>
 <p align="center">
   <img width="100%" src="assets/balloons.svg" alt="Balloons popping" />
 </p>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Thank+you%2C+2026+%F0%9F%91%8B;2027+is+almost+here+%E2%9C%A8;New+year%2C+new+builds+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Happy+New+Year%21+%F0%9F%8E%89;Welcome%2C+2027+%F0%9F%A5%82;Let%27s+build+something+great+%F0%9F%9A%80" alt="Typing SVG" />
 </p>
 
-<h2 align="center">⏳ 3 hours 16 min until 2027</h2>
+<h2 align="center">🎆 Happy New Year from Accra! 🎆</h2>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/2027_in-3_hours_16_min-A855F7?style=for-the-badge&logo=clockify&logoColor=white" alt="countdown" />
-</p>
-<p align="center"><code>2026 ████████████████████████ 100.0%</code></p>
-<p align="center"><sub>Last updated 31 Dec, 20:43 GMT · Accra, Ghana 🇬🇭</sub></p>
+<p align="center">Thank you for following my journey in 2026.<br/>Here's to more designing, building and learning in 2027 🥂</p>
 
-### 🎞️ My 2026 in a nutshell
-
-- ☕ Built **[FlowlyCof](https://flowlycof.vercel.app)**, a coffee brand homepage in Next.js
-- ⚙️ Started building **[Jeovely](https://github.com/Dadzie15/jeovely)**, a full-stack SaaS workflow automation platform
-- 🎨 Designed and shipped **[Sam's Coffee House](https://sams-coffee-house.netlify.app)**
-- 🎓 Kept learning and building as an IT student at the University of Ghana
-
-### 🎯 Into 2027
-
-- 🚀 Ship Jeovely
-- 🖌️ Design and build more in public
-- 🤝 Collaborate on more open-source projects
+<p align="center"><code>2027 ░░░░░░░░░░░░░░░░░░░░░░░░ 0.0%</code> &nbsp;let's go!</p>
+<p align="center"><sub>Last updated 01 Jan, 01:43 GMT · Accra, Ghana 🇬🇭</sub></p>
 
 ---
 
